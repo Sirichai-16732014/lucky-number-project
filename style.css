@@ -1,6 +1,6 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f0f2f5;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -10,30 +10,32 @@ body {
 
 .container {
     background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
     text-align: center;
+    width: 320px;
 }
 
-#number-display {
-    font-size: 4rem;
-    font-weight: bold;
-    color: #ff4757;
-    margin: 20px 0;
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
 }
 
 button {
-    background-color: #2ed573;
+    background-color: #6c5ce7;
     color: white;
     border: none;
-    padding: 12px 25px;
-    font-size: 1.1rem;
+    padding: 12px 30px;
+    font-size: 1rem;
     border-radius: 8px;
     cursor: pointer;
-    transition: 0.2s;
+    width: 100%;
 }
 
 button:hover {
-    background-color: #26af5f;
+    background-color: #5b4cc4;
 }
